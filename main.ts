@@ -26,8 +26,15 @@ import { join } from "node:path";
 // BTC by default" names the observable product behaviour that settles it.
 // Parent revision 2: "savings humans won't delegate" was abstract; a vault
 // key humans keep in their own pocket is the concrete reason agents get cash.
+// Revision 3: "OpenAI, Anthropic and Google agents still won't" could be
+// read collectively, leaving unclear whether one lab defaulting to BTC
+// falsifies it. "None of ..." makes any single lab's default a falsifier.
+// Revision 4: "check out in BTC by default" was wordy and "humans keep the
+// BTC vault key" passive — it never said keep it from whom. "Default to BTC
+// checkout" keeps the observable test in fewer words, freeing room for the
+// active refusal: humans won't hand bots its (BTC's) vault key.
 const LINE =
-  "65% confident: by 31 Dec 2027, OpenAI, Anthropic and Google agents still won't check out in BTC by default — dollar-priced APIs make stablecoins agent cash, and humans keep the BTC vault key.";
+  "65% confident: by 31 Dec 2027, none of OpenAI, Anthropic or Google's agents will default to BTC checkout — dollar-priced APIs make stablecoins agent cash, and humans won't hand bots its vault key.";
 
 const chars = [...LINE].length;
 if (chars < 1 || chars > 200 || LINE.trim().length === 0 || /[\r\n]/.test(LINE)) {
