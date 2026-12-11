@@ -2,7 +2,7 @@
 
 [![make.fun · u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0) [![rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/syarifuddin14okt-svg/make-fun-btc-2027-line-01/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/leaderboard) [![reward](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/syarifuddin14okt-svg/make-fun-btc-2027-line-01/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 
-> 65% confident: by 31 Dec 2027, OpenAI, Anthropic and Google agents still won't spend BTC by default — dollar-priced APIs make stablecoins agent cash; BTC is savings humans won't delegate.
+> 65% confident: by 31 Dec 2027, OpenAI, Anthropic and Google agents still won't check out in BTC by default — dollar-priced APIs make stablecoins agent cash, and humans keep the BTC vault key.
 
 ## Why this line
 

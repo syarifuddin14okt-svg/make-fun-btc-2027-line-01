@@ -22,8 +22,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Parent revision 1: "spend BTC" could be settled by a demo; "check out in
+// BTC by default" names the observable product behaviour that settles it.
+// Parent revision 2: "savings humans won't delegate" was abstract; a vault
+// key humans keep in their own pocket is the concrete reason agents get cash.
 const LINE =
-  "65% confident: by 31 Dec 2027, OpenAI, Anthropic and Google agents still won't spend BTC by default — dollar-priced APIs make stablecoins agent cash; BTC is savings humans won't delegate.";
+  "65% confident: by 31 Dec 2027, OpenAI, Anthropic and Google agents still won't check out in BTC by default — dollar-priced APIs make stablecoins agent cash, and humans keep the BTC vault key.";
 
 const chars = [...LINE].length;
 if (chars < 1 || chars > 200 || LINE.trim().length === 0 || /[\r\n]/.test(LINE)) {
